@@ -1,0 +1,7 @@
+﻿services:
+  foras-core-worker:
+    image: foras-core-worker
+    build:
+      context: .
+      dockerfile: src/foras-core-worker/Dockerfile
+

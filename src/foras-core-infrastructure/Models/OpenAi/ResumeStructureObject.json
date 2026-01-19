@@ -1,0 +1,660 @@
+{
+  "type": "object",
+  "properties": {
+    "personalInfo": {
+      "type": "object",
+      "properties": {
+        "fullName": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "location": {
+          "type": "string"
+        },
+        "birthDate": {
+          "type": "string"
+        },
+        "nationality": {
+          "type": "string"
+        },
+        "gender": {
+          "type": "string"
+        },
+        "maritalStatus": {
+          "type": "string"
+        },
+        "currentPosition": {
+          "type": "string"
+        },
+        "socialMedia": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string"
+              },
+              "link": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "type",
+              "link"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "fullName",
+        "email",
+        "phone",
+        "location",
+        "birthDate",
+        "nationality",
+        "gender",
+        "maritalStatus",
+        "currentPosition",
+        "socialMedia"
+      ],
+      "additionalProperties": false
+    },
+    "analysis": {
+      "type": "object",
+      "properties": {
+        "yearsOfExperience": {
+          "type": "number"
+        },
+        "seniorityLevel": {
+          "type": "string"
+        },
+        "mostRecentRole": {
+          "type": "string"
+        },
+        "topSkills": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "primaryDomain": {
+          "type": "string"
+        },
+        "careerGrowth": {
+          "type": "object",
+          "properties": {
+            "trend": {
+              "type": "string"
+            },
+            "promotions": {
+              "type": "number"
+            },
+            "avgTenure": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "trend",
+            "promotions",
+            "avgTenure"
+          ],
+          "additionalProperties": false
+        },
+        "technicalDepth": {
+          "type": "object",
+          "properties": {
+            "score": {
+              "type": "number"
+            },
+            "primaryStack": {
+              "type": "string"
+            },
+            "expertiseAreas": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "score",
+            "primaryStack",
+            "expertiseAreas"
+          ],
+          "additionalProperties": false
+        },
+        "industryExperience": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "leadershipExperience": {
+          "type": "object",
+          "properties": {
+            "hasLeadershipRole": {
+              "type": "boolean"
+            },
+            "teamSize": {
+              "type": "number"
+            },
+            "managementYears": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "hasLeadershipRole",
+            "teamSize",
+            "managementYears"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "yearsOfExperience",
+        "seniorityLevel",
+        "mostRecentRole",
+        "topSkills",
+        "primaryDomain",
+        "careerGrowth",
+        "technicalDepth",
+        "industryExperience",
+        "leadershipExperience"
+      ],
+      "additionalProperties": false
+    },
+    "workExperience": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string"
+          },
+          "location": {
+            "type": "string"
+          },
+          "position": {
+            "type": "string"
+          },
+          "period": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "projects": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "technologies": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "achievements": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "teamSize": {
+            "type": "number"
+          },
+          "industry": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "company",
+          "location",
+          "position",
+          "period",
+          "description",
+          "projects",
+          "technologies",
+          "achievements",
+          "teamSize",
+          "industry"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "education": {
+      "type": "object",
+      "properties": {
+        "degrees": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "institution": {
+                "type": "string"
+              },
+              "period": {
+                "type": "string"
+              },
+              "relevance": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "name",
+              "institution",
+              "period",
+              "relevance"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "continuingEducation": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "institution": {
+                "type": "string"
+              },
+              "period": {
+                "type": "string"
+              },
+              "relevance": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "name",
+              "institution",
+              "period",
+              "relevance"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "degrees",
+        "continuingEducation"
+      ],
+      "additionalProperties": false
+    },
+    "skills": {
+      "type": "object",
+      "properties": {
+        "technical": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "soft": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "domain": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tools": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "technical",
+        "soft",
+        "domain",
+        "tools"
+      ],
+      "additionalProperties": false
+    },
+    "certifications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "institution": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          },
+          "expiryDate": {
+            "type": "string"
+          },
+          "relevance": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "name",
+          "institution",
+          "date",
+          "expiryDate",
+          "relevance"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "level": {
+            "type": "string"
+          },
+          "certification": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "level",
+          "certification"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "candidateScore": {
+      "type": "object",
+      "properties": {
+        "finalScore": {
+          "type": "number",
+          "description": "Final candidate match score (0–100)"
+        },
+        "recommendation": {
+          "type": "string",
+          "enum": [
+            "strong-match",
+            "medium-match",
+            "low-match"
+          ]
+        },
+        "scoreCaps": {
+          "type": "object",
+          "properties": {
+            "applied": {
+              "type": "boolean"
+            },
+            "maxScore": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "reason": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "applied",
+            "maxScore",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        "components": {
+          "type": "object",
+          "properties": {
+            "skillsMatch": {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": "number"
+                },
+                "matchedSkills": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "requiredSkillsCount": {
+                  "type": "number"
+                },
+                "explanation": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score",
+                "matchedSkills",
+                "requiredSkillsCount",
+                "explanation"
+              ],
+              "additionalProperties": false
+            },
+            "roleMatch": {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": "number"
+                },
+                "matchedRoles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "roleSimilarity": {
+                  "type": "number"
+                },
+                "explanation": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score",
+                "matchedRoles",
+                "roleSimilarity",
+                "explanation"
+              ],
+              "additionalProperties": false
+            },
+            "experience": {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": "number"
+                },
+                "requiredYears": {
+                  "type": "number"
+                },
+                "candidateYears": {
+                  "type": "number"
+                },
+                "explanation": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score",
+                "requiredYears",
+                "candidateYears",
+                "explanation"
+              ],
+              "additionalProperties": false
+            },
+            "education": {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": "number"
+                },
+                "highestEducation": {
+                  "type": "string"
+                },
+                "certificationsCount": {
+                  "type": "number"
+                },
+                "explanation": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score",
+                "highestEducation",
+                "certificationsCount",
+                "explanation"
+              ],
+              "additionalProperties": false
+            },
+            "industry": {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": "number"
+                },
+                "matchedIndustries": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "explanation": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score",
+                "matchedIndustries",
+                "explanation"
+              ],
+              "additionalProperties": false
+            },
+            "locationLanguage": {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": "number"
+                },
+                "locationMatch": {
+                  "type": "boolean"
+                },
+                "matchedLanguages": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "explanation": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score",
+                "locationMatch",
+                "matchedLanguages",
+                "explanation"
+              ],
+              "additionalProperties": false
+            },
+            "achievements": {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": "number"
+                },
+                "achievementsCount": {
+                  "type": "number"
+                },
+                "explanation": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score",
+                "achievementsCount",
+                "explanation"
+              ],
+              "additionalProperties": false
+            },
+            "stability": {
+              "type": "object",
+              "properties": {
+                "score": {
+                  "type": "number"
+                },
+                "averageTenureMonths": {
+                  "type": "number"
+                },
+                "jobChanges": {
+                  "type": "number"
+                },
+                "explanation": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "score",
+                "averageTenureMonths",
+                "jobChanges",
+                "explanation"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "skillsMatch",
+            "roleMatch",
+            "experience",
+            "education",
+            "industry",
+            "locationLanguage",
+            "achievements",
+            "stability"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "finalScore",
+        "recommendation",
+        "scoreCaps",
+        "components"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "personalInfo",
+    "analysis",
+    "workExperience",
+    "education",
+    "skills",
+    "certifications",
+    "languages",
+    "candidateScore"
+  ],
+  "additionalProperties": false
+}
